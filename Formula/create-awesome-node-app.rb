@@ -1,8 +1,8 @@
 class CreateAwesomeNodeApp < Formula
   desc "Composable scaffolding CLI — one command, any Node.js stack"
   homepage "https://create-awesome-node-app.vercel.app"
-  url "https://registry.npmjs.org/create-awesome-node-app/-/create-awesome-node-app-0.17.4.tgz"
-  sha256 "d7851d9063e356fca1df01321bda68ae2bb446c5654e9e0837e763cb2ac344c1"
+  url "https://registry.npmjs.org/create-awesome-node-app/-/create-awesome-node-app-0.17.5.tgz"
+  sha256 "037c2f44b0e21d28a072a59fa1e53f5243f0226ba8cdbefcff14b82624668dfd"
   license "MIT"
 
   depends_on "node"
